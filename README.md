@@ -98,7 +98,7 @@ Every piece's `README.md` has its own markup, options and events.
 Every picture opens the live piece.
 
 <!-- gallery -->
-### Images & materials <sub>14</sub>
+### Images & materials <sub>9</sub>
 
 Artwork you look into: lenses, water, veils, frames.
 
@@ -116,21 +116,11 @@ Artwork you look into: lenses, water, veils, frames.
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/window-pane"><img src=".github/readme/pieces/window-pane.gif" alt="window-pane"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/window-pane"><b>window-pane</b></a><br><sub>A painting seen through a cold window on a wet day.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/ripple-pool"><img src=".github/readme/pieces/ripple-pool.gif" alt="ripple-pool"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/ripple-pool"><b>ripple-pool</b></a><br><sub>A Roman marine mosaic seen through a shallow pool of clear water, after Evan Wallace's WebGL Water.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/candle-light"><img src=".github/readme/pieces/candle-light.gif" alt="candle-light"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/candle-light"><b>candle-light</b></a><br><sub>A candlelit painting whose candle is alive.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/details-wheel"><img src=".github/readme/pieces/details-wheel.gif" alt="details-wheel"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/details-wheel"><b>details-wheel</b></a><br><sub>Any set of images starts as a pile at the centre of a pinned stage, spirals out through a full turn.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/marbling"><img src=".github/readme/pieces/marbling.gif" alt="marbling"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/marbling"><b>marbling</b></a><br><sub>A marbler's bath. Tap to drop ink and it opens on the size, pushing every earlier colour aside.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/jali-light"><img src=".github/readme/pieces/jali-light.gif" alt="jali-light"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/jali-light"><b>jali-light</b></a><br><sub>A row of real stone windows and the sun that crosses them.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/woodblock-print"><img src=".github/readme/pieces/woodblock-print.gif" alt="woodblock-print"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/woodblock-print"><b>woodblock-print</b></a><br><sub>A real Japanese colour woodblock print, printed in front of you as you scroll.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/shadow-puppet"><img src=".github/readme/pieces/shadow-puppet.gif" alt="shadow-puppet"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/shadow-puppet"><b>shadow-puppet</b></a><br><sub>Wayang kulit, seen from the shadow side.</sub></td>
-<td width="33%"></td>
 </tr>
 </table>
 
-### Objects you handle <sub>6</sub>
+### Objects you handle <sub>2</sub>
 
 Things with weight that you pull, throw, spin and tear.
 
@@ -138,33 +128,28 @@ Things with weight that you pull, throw, spin and tear.
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/kintsugi"><img src=".github/readme/pieces/kintsugi.gif" alt="kintsugi"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/kintsugi"><b>kintsugi</b></a><br><sub>A porcelain dish lying on the paper. Tap it and it cracks from where you tapped.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/moodboard"><img src=".github/readme/pieces/moodboard.gif" alt="moodboard"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/moodboard"><b>moodboard</b></a><br><sub>A pinboard for collecting pictures.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/specimen-tray"><img src=".github/readme/pieces/specimen-tray.gif" alt="specimen-tray"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/specimen-tray"><b>specimen-tray</b></a><br><sub>A naturalist's cabinet drawer of shells and coins you can handle.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/page-turn"><img src=".github/readme/pieces/page-turn.gif" alt="page-turn"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/page-turn"><b>page-turn</b></a><br><sub>An old printed herbal lying open, and you turn its leaves.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/brass-rubbing"><img src=".github/readme/pieces/brass-rubbing.gif" alt="brass-rubbing"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/brass-rubbing"><b>brass-rubbing</b></a><br><sub>A sheet of thin paper taped over a memorial brass.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/excavation"><img src=".github/readme/pieces/excavation.gif" alt="excavation"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/excavation"><b>excavation</b></a><br><sub>A Roman floor at the bottom of a trench, under a skin of sand and dust, and you uncover it with a brush.</sub></td>
+<td width="33%"></td>
 </tr>
 </table>
 
-### Buttons <sub>6</sub>
+### Buttons <sub>5</sub>
 
 Toggles, switches and loaders: a leaf that folds, steel that colours, a ring that knocks, a key that sends, a pen box that opens, an orbit that waits.
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/qalamdan"><img src=".github/readme/pieces/qalamdan.gif" alt="qalamdan"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/qalamdan"><b>qalamdan</b></a><br><sub>A toggle switch that is a Persian pen box.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/hohmann-button"><img src=".github/readme/pieces/hohmann-button.gif" alt="hohmann-button"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/hohmann-button"><b>hohmann-button</b></a><br><sub>A button that waits in a parking orbit while its work is queued.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pushou"><img src=".github/readme/pieces/pushou.gif" alt="pushou"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pushou"><b>pushou</b></a><br><sub>A press button for actions that knock or ring.</sub></td>
+<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-switch"><img src=".github/readme/pieces/mimosa-switch.gif" alt="mimosa-switch"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-switch"><b>mimosa-switch</b></a><br><sub>A switch that is one leaf of Mimosa pudica, the sensitive plant.</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-switch"><img src=".github/readme/pieces/mimosa-switch.gif" alt="mimosa-switch"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-switch"><b>mimosa-switch</b></a><br><sub>A switch that is one leaf of Mimosa pudica, the sensitive plant.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/telegraph-key"><img src=".github/readme/pieces/telegraph-key.gif" alt="telegraph-key"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/telegraph-key"><b>telegraph-key</b></a><br><sub>A Send button that is the Morse–Vail key of 1844.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/temper-button"><img src=".github/readme/pieces/temper-button.gif" alt="temper-button"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/temper-button"><b>temper-button</b></a><br><sub>A button with a face of ground steel.</sub></td>
+<td width="33%"></td>
 </tr>
 </table>
 
-### Type & text <sub>9</sub>
+### Type & text <sub>7</sub>
 
 Words set, sewn, poured and assembled.
 
@@ -176,51 +161,46 @@ Words set, sewn, poured and assembled.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-spiral"><img src=".github/readme/pieces/pretext-spiral.gif" alt="pretext-spiral"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-spiral"><b>pretext-spiral</b></a><br><sub>A paragraph wound onto a disc of fired clay, like the Phaistos Disc.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-inscription"><img src=".github/readme/pieces/pretext-inscription.gif" alt="pretext-inscription"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-inscription"><b>pretext-inscription</b></a><br><sub>A Roman inscription cut into a broken stone.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/drop-cap-gilt"><img src=".github/readme/pieces/drop-cap-gilt.gif" alt="drop-cap-gilt"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/drop-cap-gilt"><b>drop-cap-gilt</b></a><br><sub>An illuminated-manuscript drop cap for article openings.</sub></td>
+<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-gloss"><img src=".github/readme/pieces/pretext-gloss.gif" alt="pretext-gloss"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-gloss"><b>pretext-gloss</b></a><br><sub>The glossed page: a medieval glossed Bible, a Talmud folio or a Renaissance commentary page.</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-gloss"><img src=".github/readme/pieces/pretext-gloss.gif" alt="pretext-gloss"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-gloss"><b>pretext-gloss</b></a><br><sub>The glossed page: a medieval glossed Bible, a Talmud folio or a Renaissance commentary page.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-weathering"><img src=".github/readme/pieces/pretext-weathering.gif" alt="pretext-weathering"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-weathering"><b>pretext-weathering</b></a><br><sub>A paragraph cut into a block of sandstone, and three hundred years of weather, scrubbed by the scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/stitch-type"><img src=".github/readme/pieces/stitch-type.gif" alt="stitch-type"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/stitch-type"><b>stitch-type</b></a><br><sub>A heading sewn in silk on linen. The text is rasterised offscreen and turned into real embroidery.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
-### Controls & forms <sub>9</sub>
+### Controls & forms <sub>4</sub>
 
 Buttons and fields that behave like the real thing.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/elephant-clock"><img src=".github/readme/pieces/elephant-clock.gif" alt="elephant-clock"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/elephant-clock"><b>elephant-clock</b></a><br><sub>A countdown that is al-Jazari's Elephant Clock, simulated.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/dragon-volvelle"><img src=".github/readme/pieces/dragon-volvelle.gif" alt="dragon-volvelle"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/dragon-volvelle"><b>dragon-volvelle</b></a><br><sub>A loader / progress indicator that is Peter Apian's lunar dragon volvelle.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/ink-pad"><img src=".github/readme/pieces/ink-pad.gif" alt="ink-pad"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/ink-pad"><b>ink-pad</b></a><br><sub>A signature field, or a page of margin notes, that writes like a pointed dip pen on good paper.</sub></td>
-</tr>
-<tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/lustre-stars"><img src=".github/readme/pieces/lustre-stars.gif" alt="lustre-stars"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/lustre-stars"><b>lustre-stars</b></a><br><sub>A rating made of real Kashan lustre tiles.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/badbezan"><img src=".github/readme/pieces/badbezan.gif" alt="badbezan"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/badbezan"><b>badbezan</b></a><br><sub>A range input that is a Persian brisé fan.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/kongque"><img src=".github/readme/pieces/kongque.gif" alt="kongque"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/kongque"><b>kongque</b></a><br><sub>A range input that is a brisé fan with a peacock at its heart: Kunstnerviften, the Artists' Fan.</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/jubako"><img src=".github/readme/pieces/jubako.gif" alt="jubako"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/jubako"><b>jubako</b></a><br><sub>Tabs that are the tiers of a Japanese food box.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/senet"><img src=".github/readme/pieces/senet.gif" alt="senet"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/senet"><b>senet</b></a><br><sub>Pagination on a senet board. The control is a real &lt;nav&gt;&lt;ol&gt; of page links.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/tamra-nuat"><img src=".github/readme/pieces/tamra-nuat.gif" alt="tamra-nuat"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/tamra-nuat"><b>tamra-nuat</b></a><br><sub>An accordion that is a Thai folding book.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
-### Rainforest <sub>3</sub>
+### Rainforest <sub>1</sub>
 
 Trees, vines, leaves and flowers that grow, drip and open as you read.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/drip-tip"><img src=".github/readme/pieces/drip-tip.gif" alt="drip-tip"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/drip-tip"><b>drip-tip</b></a><br><sub>Rain in Henri Rousseau's The Equatorial Jungle (1909).</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-vine"><img src=".github/readme/pieces/pretext-vine.gif" alt="pretext-vine"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-vine"><b>pretext-vine</b></a><br><sub>A passionflower climbs a paragraph, and the paragraph makes room for it.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/branch-growth"><img src=".github/readme/pieces/branch-growth.gif" alt="branch-growth"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/branch-growth"><b>branch-growth</b></a><br><sub>A flowering plum branch, painted in ink, that grows down a long page as you read it.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
-### Water <sub>6</sub>
+### Water <sub>3</sub>
 
 Rivers, rain, drops and fish: water you watch, touch and scroll through.
 
@@ -230,14 +210,9 @@ Rivers, rain, drops and fish: water you watch, touch and scroll through.
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/lotus-leaf"><img src=".github/readme/pieces/lotus-leaf.gif" alt="lotus-leaf"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/lotus-leaf"><b>lotus-leaf</b></a><br><sub>Rain on a cluster of lotus leaves.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/koi-pond"><img src=".github/readme/pieces/koi-pond.gif" alt="koi-pond"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/koi-pond"><b>koi-pond</b></a><br><sub>Koi from a woodblock print swimming under water you can touch.</sub></td>
 </tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/waterfall-print"><img src=".github/readme/pieces/waterfall-print.gif" alt="waterfall-print"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/waterfall-print"><b>waterfall-print</b></a><br><sub>A descent down a Hokusai waterfall, with his painted water pouring.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-rain"><img src=".github/readme/pieces/pretext-rain.gif" alt="pretext-rain"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/pretext-rain"><b>pretext-rain</b></a><br><sub>A handwritten letter left out on a garden table, and a shower coming over it as you scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/rain-pond"><img src=".github/readme/pieces/rain-pond.gif" alt="rain-pond"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/rain-pond"><b>rain-pond</b></a><br><sub>A summer squall crossing Corot's willows, scrolled through as one weather event.</sub></td>
-</tr>
 </table>
 
-### Watercolour <sub>6</sub>
+### Watercolour <sub>3</sub>
 
 Paintings and plates rebuilt in the order they were made: pencil, washes, blooms, the last frame the original.
 
@@ -246,52 +221,6 @@ Paintings and plates rebuilt in the order they were made: pencil, washes, blooms
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/hand-colouring"><img src=".github/readme/pieces/hand-colouring.gif" alt="hand-colouring"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/hand-colouring"><b>hand-colouring</b></a><br><sub>A plate from Maria Sibylla Merian's Metamorphosis insectorum Surinamensium coloured by hand as you read.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/flower-border"><img src=".github/readme/pieces/flower-border.gif" alt="flower-border"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/flower-border"><b>flower-border</b></a><br><sub>A leaf from a Flemish book of hours, the Spinola Hours, painted in front of you as you scroll.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/wet-on-wet"><img src=".github/readme/pieces/wet-on-wet.gif" alt="wet-on-wet"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/wet-on-wet"><b>wet-on-wet</b></a><br><sub>Winslow Homer's Sloop, Nassau (1899) painted in front of you as you scroll, in the order Homer worked.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/florilegium"><img src=".github/readme/pieces/florilegium.gif" alt="florilegium"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/florilegium"><b>florilegium</b></a><br><sub>A colourist's bench.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/stipple-rose"><img src=".github/readme/pieces/stipple-rose.gif" alt="stipple-rose"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/stipple-rose"><b>stipple-rose</b></a><br><sub>A plate from Redouté's Les Roses, Rosa lucida, made in front of you as you scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/vellum-study"><img src=".github/readme/pieces/vellum-study.gif" alt="vellum-study"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/vellum-study"><b>vellum-study</b></a><br><sub>Pancrace Bessa's waratah, a botanical watercolour on vellum from about 1830.</sub></td>
-</tr>
-</table>
-
-### Scroll & navigation <sub>1</sub>
-
-Pinned scenes, progress, and ways through long pages.
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/paper-theatre"><img src=".github/readme/pieces/paper-theatre.gif" alt="paper-theatre"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/paper-theatre"><b>paper-theatre</b></a><br><sub>A Victorian toy theatre set in front of you as you scroll.</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
-</tr>
-</table>
-
-### Renaissance <sub>1</sub>
-
-Old masters remade in their own order: drawing, tempera, light, sinopia.
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/botticelli-primavera"><img src=".github/readme/pieces/botticelli-primavera.gif" alt="botticelli-primavera"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/botticelli-primavera"><b>botticelli-primavera</b></a><br><sub>Botticelli's Primavera painted in front of you as you scroll, in the order of egg tempera.</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
-</tr>
-</table>
-
-### Biodiversity <sub>4</sub>
-
-Plates of living things, coloured as you scroll: insects, anemones, radiolaria, a heron.
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/haeckel-radiolaria"><img src=".github/readme/pieces/haeckel-radiolaria.gif" alt="haeckel-radiolaria"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/haeckel-radiolaria"><b>haeckel-radiolaria</b></a><br><sub>Haeckel's radiolaria plate inks in radially as you scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/coral-biodiversity"><img src=".github/readme/pieces/coral-biodiversity.gif" alt="coral-biodiversity"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/coral-biodiversity"><b>coral-biodiversity</b></a><br><sub>Haeckel's sea anemones arrive as line and bloom into full colour as you scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/merian-metamorphosis"><img src=".github/readme/pieces/merian-metamorphosis.gif" alt="merian-metamorphosis"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/merian-metamorphosis"><b>merian-metamorphosis</b></a><br><sub>Merian's pomegranate plate arrives as bare engraving and takes its hand-colouring as you scroll.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/audubon-heron"><img src=".github/readme/pieces/audubon-heron.gif" alt="audubon-heron"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/audubon-heron"><b>audubon-heron</b></a><br><sub>John James Audubon's Great Blue Heron, Plate 211 of The Birds of America, coloured by hand as you scroll.</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -360,7 +289,7 @@ Your own site, built by your coding agent from your real work, links and writing
 </table>
 
 <details>
-<summary><b>Also kept</b> · 23 more, from outside the catalogue</summary>
+<summary><b>Also kept</b> · 14 more, from outside the catalogue</summary>
 
 <table>
 <tr>
@@ -370,22 +299,7 @@ Your own site, built by your coding agent from your real work, links and writing
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/plums-and-custard"><img src=".github/readme/pieces/plums-and-custard.gif" alt="plums-and-custard"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/plums-and-custard"><b>plums-and-custard</b></a><br><sub>James Sowerby's plate of the "plums and custard" fungus, made in front of you as you scroll.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/glowworm-grotto"><img src=".github/readme/pieces/glowworm-grotto.gif" alt="glowworm-grotto"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/glowworm-grotto"><b>glowworm-grotto</b></a><br><sub>A glowworm cave as a dark plate on the page.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/cera-tablet"><img src=".github/readme/pieces/cera-tablet.gif" alt="cera-tablet"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/cera-tablet"><b>cera-tablet</b></a><br><sub>A text field that is a real wax tablet.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-toggle"><img src=".github/readme/pieces/mimosa-toggle.gif" alt="mimosa-toggle"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/mimosa-toggle"><b>mimosa-toggle</b></a><br><sub>A switch that is a leaf of a real botanical plate.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/temper-run"><img src=".github/readme/pieces/temper-run.gif" alt="temper-run"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/temper-run"><b>temper-run</b></a><br><sub>Ground steel that tempers, cut into a small kit for real pages.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/crt-ident"><img src=".github/readme/pieces/crt-ident.gif" alt="crt-ident"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/crt-ident"><b>crt-ident</b></a><br><sub>Any logo, shown on a colour television of about 1985.</sub></td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/coral-reef"><img src=".github/readme/pieces/coral-reef.gif" alt="coral-reef"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/coral-reef"><b>coral-reef</b></a><br><sub>The Great Barrier Reef as William Saville-Kent showed it to London in 1893.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/reedbed"><img src=".github/readme/pieces/reedbed.gif" alt="reedbed"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/reedbed"><b>reedbed</b></a></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/murmuration"><img src=".github/readme/pieces/murmuration.gif" alt="murmuration"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/murmuration"><b>murmuration</b></a><br><sub>George Inness's A Winter Sky, a frozen marsh at the end of a December afternoon.</sub></td>
-</tr>
-<tr>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/temper-run-previous"><img src=".github/readme/pieces/temper-run-previous.gif" alt="temper-run-previous"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/temper-run-previous"><b>temper-run-previous</b></a><br><sub>A progress bar that is a ground steel chisel being tempered.</sub></td>
-<td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/seagrass-meadow-previous"><img src=".github/readme/pieces/seagrass-meadow-previous.gif" alt="seagrass-meadow-previous"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/seagrass-meadow-previous"><b>seagrass-meadow-previous</b></a><br><sub>A hero band five metres down in a Mediterranean Posidonia meadow on a sunny day.</sub></td>
 <td width="33%" valign="top"><a href="https://socialacolyte.github.io/stylefeatures/#/autoscroll-drift"><img src=".github/readme/pieces/autoscroll-drift.gif" alt="autoscroll-drift"></a><br><a href="https://socialacolyte.github.io/stylefeatures/#/autoscroll-drift"><b>autoscroll-drift</b></a></td>
 </tr>
 <tr>
