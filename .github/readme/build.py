@@ -23,6 +23,9 @@ def catalogue():
     return data
 
 def thumb(p):
+    gif = os.path.join(THUMBS, p['slug'] + '.gif')  # a moving picture of the piece, when there is one
+    if os.path.exists(gif):
+        return os.path.relpath(gif, ROOT)
     src = os.path.join(ROOT, p['thumb'])
     dst = os.path.join(THUMBS, p['slug'] + '.webp')
     if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
@@ -127,7 +130,7 @@ def main():
         md = pat.sub(lambda m: m.group(1) + '\n' + body + '\n' + m.group(2), md)
     open(path, 'w', encoding='utf-8').write(md)
 
-    keep = {p['slug'] + '.webp' for p in pieces}
+    keep = {p['slug'] + ext for p in pieces for ext in ('.webp', '.gif')}
     for f in os.listdir(THUMBS):
         if f not in keep:
             os.remove(os.path.join(THUMBS, f))
