@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500..700&family=Funnel+Sans:wght@400..600&display=swap" rel="stylesheet">
 <style>
-/* A white catalogue. The picture is the grid of pieces itself, opening under a modest title.
-   Colour comes only from the thumbnails: white ground, black type, one blue for links and focus.
+/* A white catalogue sheet laid on a watercolour: Turner's The Red Rigi fills the screen behind it.
+   The painting shows above and around the sheet; inside it, white ground, black type, one blue.
    Type: Funnel Display for the name and piece titles, Funnel Sans for everything else.
    Layout: the name, one line, a row of category filters, the grid, a small footer.
    Motion: one, the room rising into place when a piece opens; reduced motion shows it at rest.
@@ -19,18 +19,25 @@
   --display:'Funnel Display',system-ui,sans-serif;--sans:'Funnel Sans',system-ui,sans-serif;--gutter:clamp(18px,3.4vw,48px)}
 *{box-sizing:border-box}
 html{scroll-padding-top:72px}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:#d8c7a6;color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
+/* ---------- the painting behind, and the sheet on it */
+.wall{position:fixed;inset:0;z-index:-1;background:#d8c7a6 url(c/wall/red-rigi.webp) 50% 40%/cover no-repeat}
+@media (max-width:900px){.wall{background-image:url(c/wall/red-rigi-1200.webp)}}
+@media (max-width:560px){.wall{background:url(c/wall/red-rigi-1200.webp) 38% 0/auto 62vh no-repeat,#cdbfa3 url(c/wall/red-rigi-1200.webp) 50% 70%/cover no-repeat}}
+.sheet{position:relative;width:calc(100% - 2*clamp(10px,4.4vw,88px));max-width:1440px;margin:clamp(220px,50vh,520px) auto clamp(56px,12vh,140px);background:#fff;border-radius:clamp(14px,1.4vw,22px)}
+@media (max-width:560px){.sheet{margin-top:clamp(200px,40vh,360px)}}
+
 /* ---------- the name and one line */
-.head{padding:clamp(40px,7vh,72px) var(--gutter) clamp(28px,4vh,40px);max-width:1440px;margin:0 auto}
+.head{padding:clamp(32px,5vh,56px) var(--gutter) clamp(24px,3.4vh,36px);max-width:1440px;margin:0 auto}
 .head h1{margin:0;font:600 clamp(44px,6.4vw,92px)/.95 var(--display);letter-spacing:-.025em}
 .head p{margin:18px 0 0;max-width:34em;font-size:clamp(17px,1.4vw,19px);line-height:1.45;color:var(--ink-2)}
 
 /* ---------- filters */
-.bar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid transparent;transition:border-color .2s}
+.bar{position:sticky;top:0;z-index:10;background:#fff;border-radius:0;border-bottom:1px solid transparent;transition:border-color .2s}
 .bar.stuck{border-bottom-color:var(--rule)}
 .bar-in{max-width:1440px;margin:0 auto;padding:0 var(--gutter);display:flex;align-items:center;gap:20px;min-height:60px}
 .filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;padding:10px 0}
@@ -71,11 +78,13 @@ main{max-width:1440px;margin:0 auto;padding:clamp(20px,3vh,32px) var(--gutter) 0
 }
 
 /* ---------- footer */
-footer{max-width:1440px;margin:clamp(72px,12vh,120px) auto 0;padding:28px var(--gutter) 40px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;font-size:15px;color:var(--ink-2)}
+footer{max-width:1440px;margin:clamp(72px,12vh,120px) auto 0;padding:28px var(--gutter) 36px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;font-size:15px;color:var(--ink-2)}
 footer p{margin:0;max-width:40em}
 footer nav{display:flex;gap:22px}
 footer nav a{color:var(--ink);text-underline-offset:3px}
 footer nav a:hover{color:var(--accent)}
+.wallcredit{flex-basis:100%;font-size:14px;color:var(--ink-3)}
+.wallcredit a{color:inherit;text-underline-offset:3px}
 
 /* ---------- room */
 .room{position:fixed;inset:0;z-index:60;background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px);visibility:hidden;opacity:0}
@@ -185,6 +194,8 @@ footer nav a:hover{color:var(--accent)}
 </style>
 </head>
 <body>
+<div class="wall" aria-hidden="true"></div>
+<div class="sheet">
 <header class="head" id="top">
   <h1>StyleFeatures</h1>
   <p>Free living pieces for web pages, drawn from paintings, plates, water and stone. Each one downloads as a folder you can drop into a page.</p>
@@ -200,7 +211,9 @@ footer nav a:hover{color:var(--accent)}
 <footer>
   <p>Code under the MIT licence. Paintings, plates and sounds keep their own licences, credited with each piece. <span id="built"></span></p>
   <nav aria-label="Elsewhere"><a href="https://github.com/SocialAcolyte/stylefeatures">GitHub</a><a href="https://monetshot.pages.dev/">Monet Shot</a><a href="https://socialacolyte.github.io/">SocialAcolyte</a></nav>
+  <p class="wallcredit">Behind the page: J. M. W. Turner, <a href="https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_The_Red_Rigi_-_Google_Art_Project.jpg">The Red Rigi</a>, watercolour, 1842. Public domain.</p>
 </footer>
+</div>
 
 <div class="room" id="room" role="dialog" aria-modal="true" aria-labelledby="rt" aria-hidden="true">
   <div class="view" id="view" data-tab="preview">
